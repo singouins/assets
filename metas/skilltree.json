@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "maxPoints": 100,
   "openThreshold": 13,
   "trees": [
@@ -437,7 +437,7 @@
               "id": "muskle.n4.kosto.1",
               "kind": "skill",
               "max": 5,
-              "skill": null,
+              "skill": "TakecoverActionsFightClass",
               "skillId": 14,
               "stat": null,
               "minLevel": null,
@@ -3346,7 +3346,7 @@
               "id": "brikole.n2.1",
               "kind": "skill",
               "max": 5,
-              "skill": null,
+              "skill": "PicketdiggingActionsFightClass",
               "skillId": 88,
               "stat": null,
               "minLevel": 14,
@@ -3914,7 +3914,7 @@
         "kosto"
       ],
       "max": 1,
-      "skill": null,
+      "skill": "GothatwayActionsFightClass",
       "skillId": 21,
       "label": "C'est par là k'ça s'passe",
       "opens": {
