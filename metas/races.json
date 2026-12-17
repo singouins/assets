@@ -206,7 +206,15 @@
         "min_p":3,
         "min_r":3,
         "min_v":3,
-        "name":"Salamandre"
+        "name":"Salamandre",
+        "skills":{
+            "Big":[],
+            "Boss":[],
+            "God":[],
+            "Medium":[],
+            "Small":[],
+            "Unique":[]
+        }
     },
     {
         "id":12,
@@ -225,7 +233,15 @@
         "min_p":3,
         "min_r":3,
         "min_v":3,
-        "name":"Guerrier Salamandre"
+        "name":"Guerrier Salamandre",
+        "skills":{
+            "Big":[],
+            "Boss":[],
+            "God":[],
+            "Medium":[],
+            "Small":[],
+            "Unique":[]
+        }
     },
     {
         "id":13,
@@ -244,7 +260,15 @@
         "min_p":3,
         "min_r":3,
         "min_v":3,
-        "name":"Mage Salamandre"
+        "name":"Mage Salamandre",
+        "skills":{
+            "Big":[],
+            "Boss":[],
+            "God":[],
+            "Medium":[],
+            "Small":[],
+            "Unique":[]
+        }
     },
     {
         "id":14,
@@ -263,7 +287,15 @@
         "min_p":3,
         "min_r":3,
         "min_v":3,
-        "name":"Maître Salamandre"
+        "name":"Maître Salamandre",
+        "skills":{
+            "Big":[],
+            "Boss":[],
+            "God":[],
+            "Medium":[],
+            "Small":[],
+            "Unique":[]
+        }
     },
     {
         "id":15,
@@ -282,7 +314,45 @@
         "min_p":100,
         "min_r":50,
         "min_v":0,
-        "name":"Fungus Normalus"
+        "name":"Fungus Normalus",
+        "skills":{
+            "Big":[
+                {
+                    "level":3,
+                    "name":"SporecloudActionsFightClass"
+                }
+            ],
+            "Boss":[
+                {
+                    "level":5,
+                    "name":"SporecloudActionsFightClass"
+                }
+            ],
+            "God":[
+                {
+                    "level":6,
+                    "name":"SporecloudActionsFightClass"
+                }
+            ],
+            "Medium":[
+                {
+                    "level":2,
+                    "name":"SporecloudActionsFightClass"
+                }
+            ],
+            "Small":[
+                {
+                    "level":1,
+                    "name":"SporecloudActionsFightClass"
+                }
+            ],
+            "Unique":[
+                {
+                    "level":4,
+                    "name":"SporecloudActionsFightClass"
+                }
+            ]
+        }
     },
     {
         "id":16,
@@ -301,6 +371,44 @@
         "min_p":100,
         "min_r":50,
         "min_v":0,
-        "name":"Fungus Toxicus"
+        "name":"Fungus Toxicus",
+        "skills":{
+            "Big":[
+                {
+                    "level":3,
+                    "name":"SporecloudActionsFightClass"
+                }
+            ],
+            "Boss":[
+                {
+                    "level":5,
+                    "name":"SporecloudActionsFightClass"
+                }
+            ],
+            "God":[
+                {
+                    "level":6,
+                    "name":"SporecloudActionsFightClass"
+                }
+            ],
+            "Medium":[
+                {
+                    "level":2,
+                    "name":"SporecloudActionsFightClass"
+                }
+            ],
+            "Small":[
+                {
+                    "level":1,
+                    "name":"SporecloudActionsFightClass"
+                }
+            ],
+            "Unique":[
+                {
+                    "level":4,
+                    "name":"SporecloudActionsFightClass"
+                }
+            ]
+        }
     }
 ]
